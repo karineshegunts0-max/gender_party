@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Լևոն & Անի — Գենդեր փարթի</title>
+  <meta name="description" content="Հրավիրում ենք գենդեր փարթիի՝ Լանջ Ռեստորան, օգոստոսի 2, ժամը 17:00" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@300;400;500;600&family=Noto+Serif+Armenian:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true">
+    <div class="wash wash-blush"></div>
+    <div class="wash wash-sky"></div>
+    <div class="wash wash-mist"></div>
+    <div class="wash wash-soft"></div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow reveal" style="--d: 0.1s">հրավիրատոմս</p>
+      <h1 class="names reveal" style="--d: 0.35s">
+        <span>Լևոն</span>
+        <span class="amp" aria-hidden="true">&</span>
+        <span>Անի</span>
+      </h1>
+      <div class="mark reveal" style="--d: 0.5s" aria-hidden="true">
+        <svg viewBox="0 0 200 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="ribbon ribbon-blush" d="M10 28C28 8 52 8 70 28C88 48 112 48 130 28" stroke-width="1.6" stroke-linecap="round"/>
+          <path class="ribbon ribbon-sky" d="M70 28C88 8 112 8 130 28C148 48 172 48 190 28" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="100" cy="28" r="4.5" class="knot"/>
+          <circle cx="100" cy="28" r="9" class="knot-ring"/>
+        </svg>
+      </div>
+      <h2 class="headline reveal" style="--d: 0.65s">Գենդեր փարթի</h2>
+      <p class="lede reveal" style="--d: 0.85s">
+        Միասին բացահայտենք՝ տղա, թե աղջիկ
+      </p>
+    </section>
+
+    <section class="details" id="details">
+      <div class="venue reveal-up" style="--d: 0.05s">
+        <p class="label">Վայր</p>
+        <p class="value">Լանջ Ռեստորան</p>
+      </div>
+
+      <div class="when reveal-up" style="--d: 0.15s">
+        <article class="calendar" aria-label="Օգոստոսի 2, 2026">
+          <header class="calendar-top">
+            <span class="calendar-month">Օգոստոս</span>
+            <span class="calendar-year">2026</span>
+          </header>
+          <div class="calendar-weekdays" aria-hidden="true">
+            <span>Երկ</span><span>Երե</span><span>Չոր</span><span>Հին</span><span>Ուր</span><span>Շաբ</span><span>Կիր</span>
+          </div>
+          <div class="calendar-days" role="grid">
+            <span class="empty"></span><span class="empty"></span><span class="empty"></span><span class="empty"></span><span class="empty"></span>
+            <span>1</span>
+            <span class="is-event" aria-current="date"><em>2</em></span>
+            <span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span>
+            <span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span>
+            <span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span>
+            <span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span>
+            <span>31</span>
+          </div>
+        </article>
+
+        <article class="clock" aria-label="Ժամը 17:00">
+          <div class="clock-face">
+            <span class="tick tick-12"></span>
+            <span class="tick tick-3"></span>
+            <span class="tick tick-6"></span>
+            <span class="tick tick-9"></span>
+            <span class="hand hand-hour"></span>
+            <span class="hand hand-minute"></span>
+            <span class="clock-center"></span>
+            <span class="clock-time">17:00</span>
+          </div>
+          <p class="clock-caption">ժամը</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="actions reveal-up" style="--d: 0.15s" aria-label="Գործողություններ">
+      <a
+        class="action-btn"
+        href="https://www.google.com/maps/dir/?api=1&destination=40.178407,44.530495"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Ուղղություններ
+      </a>
+    </section>
+
+    <section class="map-section reveal-up" style="--d: 0.2s" id="map" aria-labelledby="map-title">
+      <div class="map-header">
+        <p class="label" id="map-title">Քարտեզ</p>
+        <p class="map-address">Գևորգ Ջահուկյան 213/9, Երևան</p>
+      </div>
+      <div class="map-frame">
+        <iframe
+          title="Լանջ Ռեստորան՝ քարտեզ"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=40.178407,44.530495&z=16&hl=hy&output=embed"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </section>
+
+    <footer class="footer reveal-up" style="--d: 0.3s">
+      <p>Սիրով սպասում ենք ձեզ</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
